@@ -92,7 +92,7 @@ public:
             full_adder(&fa_nets_[7][0], &fa_nets_[7][1], &fa_nets_[7][2],
                        &fa_nets_[7][3], &fa_nets_[7][4]),
         }},
-        overflow_net_(overflow_net) {}
+        overflow_net_(overflow_net) {};
   void eval() {
     fa_nets_[0][0].change_signal(bus_in_->get_line(0)->get_signal());
     fa_nets_[0][1].change_signal(bus_in_->get_line(8)->get_signal());

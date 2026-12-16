@@ -1,6 +1,6 @@
 #ifndef RAM_HPP
 #define RAM_HPP
-#include "basic_components.hpp"
+#include "vcpu_parts/basic_components.hpp"
 #include <array>
 namespace memory_components {
 class gated_latch {

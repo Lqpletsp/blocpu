@@ -1,14 +1,14 @@
 #ifndef CORE_HPP
 #define CORE_HPP
-#include "../../modular_parts/memory.hpp"
-#include "../../modular_parts/vcpu_parts/basic_components.hpp"
-#include "../../modular_parts/vcpu_parts/v_alu.hpp"
-namespace cpu_components {
+#include "../../source/modular_parts/memory.hpp"
+#include "../../source/modular_parts/vcpu_parts/basic_components.hpp"
+#include "../../source/modular_parts/vcpu_parts/v_alu.hpp"
+namespace vna {
 class core_8b {
 private:
-  bus bus_16b1_in_, bus_16b1_out_;
-  net net1_in_, net2_in_, net3_in_, net4_out_;
-  arithmetic_logic_unit_8b alu_8b_;
+  cpu_components::bus bus_16b1_in_, bus_16b1_out_;
+  cpu_components::net net1_in_, net2_in_, net3_in_, net4_out_;
+  cpu_components::arithmetic_logic_unit_8b alu_8b_;
   std::array<memory_components::register_8b, 1024> cache1_;
 
 public:
@@ -19,5 +19,5 @@ public:
         cache1_{} {};
 };
 
-} // namespace cpu_components
+} // namespace vna
 #endif
